@@ -1,0 +1,6 @@
+﻿# Runtime dependencies for tools/knowledge_updater.py
+requests>=2.28.0
+
+# Optional dependency for JavaScript-heavy domain sources.
+# If crawl4ai is installed, the updater will use it first and fall back to requests.
+# Install with: pip install crawl4ai>=0.3.0
